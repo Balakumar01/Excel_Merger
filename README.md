@@ -1,0 +1,1 @@
+The Excel Merger App is a browser-based tool that lets you upload and merge multiple Excel files into a single consolidated file. Built with pure HTML, CSS, and JavaScript, it runs entirely on the client side — no server, no data sharing. Simply upload, merge, and download your Excel file with ease.
